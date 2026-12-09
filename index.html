@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Emergency Manager</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="brand">
+    <span class="brand-icon">+</span>
+    <span>Emergency Manager</span>
+  </div>
+  <span class="status">PERSONAL VAULT</span>
+</header>
+
+<main class="container">
+
+  <section class="welcome">
+    <div>
+      <p class="eyebrow">PERSONAL SAFETY</p>
+      <h1>Emergency Information</h1>
+      <p>Keep important information accessible when it matters.</p>
+    </div>
+    <div class="shield">✚</div>
+  </section>
+
+  <section class="emergency-banner">
+    <div>
+      <h3>Need emergency assistance?</h3>
+      <p>India emergency response number</p>
+    </div>
+    <a href="tel:112" class="emergency-btn">Call 112</a>
+  </section>
+
+  <div class="section-heading">
+    <h2>Personal Information</h2>
+    <span>01 / PROFILE</span>
+  </div>
+
+  <section class="card">
+    <form id="profileForm">
+      <div class="form-grid">
+        <label>Full Name
+          <input id="name" placeholder="Enter full name" required>
+        </label>
+        <label>Blood Group
+          <select id="blood">
+            <option value="">Select blood group</option>
+            <option>A+</option><option>A-</option>
+            <option>B+</option><option>B-</option>
+            <option>O+</option><option>O-</option>
+            <option>AB+</option><option>AB-</option>
+          </select>
+        </label>
+        <label>Age
+          <input id="age" type="number" min="1" max="120" placeholder="Age">
+        </label>
+        <label>Emergency Address
+          <input id="address" placeholder="Your address">
+        </label>
+      </div>
+      <button type="submit">Save Profile</button>
+    </form>
+  </section>
+
+  <div class="section-heading">
+    <h2>Emergency Contacts</h2>
+    <span>02 / CONTACTS</span>
+  </div>
+
+  <section class="card">
+    <form id="contactForm">
+      <div class="form-grid">
+        <label>Contact Name
+          <input id="contactName" placeholder="e.g. Family member" required>
+        </label>
+        <label>Phone Number
+          <input id="contactPhone" type="tel" placeholder="Phone number" required>
+        </label>
+      </div>
+      <button type="submit">+ Add Contact</button>
+    </form>
+    <div id="contactList" class="list"></div>
+  </section>
+
+  <div class="section-heading">
+    <h2>Medical Information</h2>
+    <span>03 / HEALTH</span>
+  </div>
+
+  <section class="card">
+    <form id="medicalForm">
+      <label>Allergies
+        <textarea id="allergies" placeholder="Mention known allergies"></textarea>
+      </label>
+      <label>Medical Conditions
+        <textarea id="conditions" placeholder="Relevant medical conditions"></textarea>
+      </label>
+      <label>Current Medications
+        <textarea id="medications" placeholder="Medicine names and prescribed details"></textarea>
+      </label>
+      <label>Additional Notes
+        <textarea id="notes" placeholder="Other important information"></textarea>
+      </label>
+      <button type="submit">Save Medical Information</button>
+    </form>
+  </section>
+
+  <div class="section-heading">
+    <h2>Important Numbers</h2>
+    <span>04 / QUICK ACCESS</span>
+  </div>
+
+  <section class="card number-list">
+    <div class="number-item">
+      <div><strong>Emergency Response</strong><p>India</p></div>
+      <a href="tel:112">112 ↗</a>
+    </div>
+    <div class="number-item">
+      <div><strong>Fire Service</strong><p>India</p></div>
+      <a href="tel:101">101 ↗</a>
+    </div>
+    <div class="number-item">
+      <div><strong>Ambulance</strong><p>India</p></div>
+      <a href="tel:102">102 ↗</a>
+    </div>
+  </section>
+
+  <section class="card privacy">
+    <h3>Privacy & Safety</h3>
+    <p>Your information is stored in this browser. It is not automatically sent to emergency services or your contacts.</p>
+    <button id="exportBtn" class="secondary">Export My Information</button>
+  </section>
+
+  <footer>EMERGENCY MANAGER · PERSONAL INFORMATION SYSTEM</footer>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
